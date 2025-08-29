@@ -61,7 +61,8 @@ OBJECTIVES
 Sketch thumbnail layouts for homepage and key internal pages: 
 
 Create a basic sitemap outlining main pages and navigation flow: 
+Develop wireframes for structure and content placement 
 
  
 
-<<ThumbnailHomepageLayout.pptx>>
+[THUMBNAIL LAYOUT](<<ThumbnailHomepageLayout.pptx>>)
