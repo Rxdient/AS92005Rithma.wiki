@@ -65,4 +65,4 @@ Develop wireframes for structure and content placement
 
  
 
-[THUMBNAIL LAYOUT](<<ThumbnailHomepageLayout.pptx>>)
+[THUMBNAIL PAGE LAYOUT](<<ThumbnailHomepageLayout.pptx>>)
